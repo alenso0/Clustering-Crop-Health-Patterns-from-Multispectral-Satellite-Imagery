@@ -80,7 +80,7 @@ echo  Launching Streamlit web app ...
 echo  Open http://localhost:8501 in your browser.
 echo  Press Ctrl+C to stop.
 echo.
-streamlit run app.py
+python -m streamlit run app.py
 goto :done
 
 :run_all
@@ -88,7 +88,7 @@ call :run_pipeline
 call :run_report
 echo.
 echo  Launching web app ...
-streamlit run app.py
+python -m streamlit run app.py
 goto :done
 
 :error
